@@ -1,0 +1,27 @@
+# Core Networking and Scanning
+scapy>=2.5.0
+python-nmap>=0.7.1
+netaddr>=1.3.0
+
+# Data Processing
+networkx>=3.2.1
+pydantic>=2.7.0
+
+# API and Backend
+fastapi>=0.115.0
+uvicorn>=0.30.0
+orjson>=3.10.0
+
+# Dashboard Communication
+websockets>=12.0
+aiohttp>=3.10.0
+
+# Plugin Sandbox
+importlib-metadata>=7.0.0
+
+# Utilities
+rich>=13.7.0
+click>=8.1.7
+
+# Optional but useful
+psutil>=5.9.8
