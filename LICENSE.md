@@ -1,4 +1,4 @@
-Copyright (c) 2025-present Sokolov. All rights reserved.
+Copyright (c) 2025-present Abhiram S. All rights reserved.
 
 This repository and its contents are proprietary and confidential.  
 
