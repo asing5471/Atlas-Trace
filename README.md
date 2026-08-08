@@ -59,7 +59,7 @@ AtlasTrace is an agentless network topology mapper and exposure scoring tool. It
 ## Installation
 
 ```bash
-git clone https://github.com/sokolov980/atlas-trace
+git clone https://github.com/asing5471/atlas-trace
 cd atlas-trace
 pip install -r requirements.txt
 ```
